@@ -5,6 +5,7 @@ _testing/
 
 # ---- large json downloads
 *.json
+*.geojson
 
 # ---- log files
 *.log
