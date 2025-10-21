@@ -1,0 +1,16 @@
+# ---- log, archive & testing archive directories
+_archive/
+_logs/
+_testing/
+
+# ---- large json downloads
+*.json
+
+# ---- log files
+*.log
+
+# ---- Python & IDE cruft
+__pycache__/
+*.py[cod]
+.idea
+.venv
