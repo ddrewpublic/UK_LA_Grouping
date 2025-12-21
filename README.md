@@ -5,7 +5,7 @@ It uses a Kempe-chain algorithm to apply **4-colour map colouring** (using a Kem
 
 ---
 
-## 🗺️ Example Output
+## Example Output
 
 ![UK LA Map Example](./_output/LA_map_test.png)
 
@@ -18,7 +18,7 @@ It uses a Kempe-chain algorithm to apply **4-colour map colouring** (using a Kem
 
 ---
 
-## 🧩 Features
+## Features
 - Built / Tested / Run in Python 3.10  
 - Downloads and caches LAD boundary GeoJSON (BGC variant).
 - Builds topological adjacency between polygons (edge-sharing only).
@@ -29,14 +29,14 @@ It uses a Kempe-chain algorithm to apply **4-colour map colouring** (using a Kem
 
 ---
 
-## ⚙️ Requirements
+## Requirements
 
 - Install dependencies:
 ```bash
 pip install geopandas shapely folium matplotlib rich numpy
 ```
 
-## ▶️ Usage
+## Usage
 
 
 1. Grouping (Optional)
@@ -64,7 +64,7 @@ pip install geopandas shapely folium matplotlib rich numpy
      - _output/LA_map_test.html - interactive map
    <br>
 
-## 🧠 Algorithm Overview
+## Algorithm Overview
 
 Uses a Kempe-chain 4-colour algorithm:
 1. Sorts nodes by degree (most-connected first).
@@ -74,5 +74,5 @@ Uses a Kempe-chain 4-colour algorithm:
 
 
 
-## 🧾 License
+## License
 MIT License - free to use, modify, and share.
